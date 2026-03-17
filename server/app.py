@@ -2,9 +2,8 @@ from datetime import datetime
 
 from flask import Flask, request
 from markupsafe import escape
-from werkzeug.wrappers import response
-
 from weather import Weather
+from werkzeug.wrappers import response
 
 app = Flask(__name__)
 
